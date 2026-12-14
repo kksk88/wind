@@ -1,0 +1,14 @@
+name: WindTurbineClassification
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3
+  - imbalanced-learn
+  - matplotlib
+  - pandas
+  - jupyterlab
+  - openpyxl
+  - ruff
+  - myst-nb
+  - pydata-sphinx-theme
